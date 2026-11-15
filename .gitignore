@@ -1,0 +1,7 @@
+# Systemdateien von macOS und Windows
+.DS_Store
+Thumbs.db
+
+# Einstellungen von Editoren
+.vscode/
+.idea/
